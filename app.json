@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "AirScreen",
+    "slug": "airscreen-app",
+    "scheme": "airscreen",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "plugins": [
+      "./app.plugin.js"
+    ],
+    "android": {
+      "package": "com.mangwahyu.airscreen",
+      "permissions": []
+    },
+    "extra": {
+      "macHost": "192.168.1.10",
+      "touchPort": 33335,
+      "ap2AuthProxyBaseUrl": null
+    },
+    "ios": {
+      "bundleIdentifier": "com.mangwahyu.airscreen"
+    }
+  }
+}
